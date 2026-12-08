@@ -28,3 +28,15 @@
         }
     }
 }
+
+// Итоговый блок (цена, согласия, кнопка) — вместо заливки тонкая обводка, как у карточек корзины.
+.checkout-page .checkout-summary {
+    border: 1px solid var(--cs-2);
+    border-radius: var(--adv-rounded-3);
+    padding: 20px;
+}
+
+.mobile-version .checkout-page .checkout-summary {
+    padding: 12px;
+}
+
