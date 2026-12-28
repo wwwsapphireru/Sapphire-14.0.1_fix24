@@ -20,6 +20,7 @@ namespace AdvantShop.Models.User
         public string CustomerPhoneField { get; set; }
         public bool IsShowPhone { get; set; }
         public bool IsRequiredPhone { get; set; }
+        public bool IsRequiredCity { get; set; }
         public bool EnablePhoneMask { get; set; }
         public string BirthDayFieldName { get; set; }
         public bool IsShowBirthDay { get; set; }
