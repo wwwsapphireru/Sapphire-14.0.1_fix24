@@ -1,3 +1,5 @@
+import type { ILocation } from '../../@types/location';
+
 export interface ICustomerField {
     Id: number;
     Name: string;
@@ -39,6 +41,8 @@ export interface IRegistration {
     UserAgreementForPromotionalNewsletter: boolean;
     CustomerType: string;
     Captcha: string | null;
+    Location: ILocation | null;
+    City: string | null;
 }
 
 export interface IRegistrationSettings {
@@ -56,6 +60,7 @@ export interface IRegistrationSettings {
     CustomerPhoneField: string | null;
     IsShowPhone: boolean;
     IsRequiredPhone: boolean;
+    IsRequiredCity: boolean;
     EnablePhoneMask: boolean;
     BirthDayFieldName: string | null;
     IsShowBirthDay: boolean;
@@ -84,4 +89,3 @@ export interface ISuggestions {
 }
 
 export type MethodType = 'email' | 'code' | 'full';
-

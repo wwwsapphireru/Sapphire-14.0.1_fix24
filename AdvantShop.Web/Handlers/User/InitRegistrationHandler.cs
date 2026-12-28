@@ -105,6 +105,7 @@ namespace AdvantShop.Handlers.User
                 CustomerPhoneField = SettingsCheckout.CustomerPhoneField,
                 IsShowPhone = SettingsCheckout.IsShowPhone,
                 IsRequiredPhone = SettingsCheckout.IsRequiredPhone,
+                IsRequiredCity = SettingsCheckout.IsRequiredCity,//GlorySoft_050
                 EnablePhoneMask = SettingsMain.EnablePhoneMask,
                 BirthDayFieldName = SettingsCheckout.BirthDayFieldName,
                 IsShowBirthDay = SettingsCheckout.IsShowBirthDay,

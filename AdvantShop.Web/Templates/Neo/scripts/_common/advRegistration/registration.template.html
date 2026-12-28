@@ -142,6 +142,47 @@
                 </div>
             </div>
 
+            <label class="row middle-xs form-field-control">
+                <span class="col-xs-12 form-field-name-wrap">
+                    <span class="form-field-name vertical-interval-xsmall"
+                          data-ng-class="{'input-required': $ctrl.settings.IsRequiredCity}">
+                        Населенный пункт
+                    </span>
+                </span>
+                <span class="col-xs-12 form-field-input-wrap">
+                    <span class="autocompleter-block form-field-input vertical-interval-xsmall"
+                          data-field="Name"
+                          data-autocompleter
+                          data-min-length="2"
+                          data-request-url="/location/GetCitiesAutocomplete"
+                          data-template-path="scripts/_common/autocompleter/templates/location.html"
+                          data-apply-fn="$ctrl.processCity(obj, 0)">
+                        <input type="text"
+                               class="input-small"
+                               name="City"
+                               autocomplete="address-level2"
+                               placeholder="Начните вводить город"
+                               maxlength="70"
+                               data-autocompleter-input=""
+                               data-ng-required="$ctrl.settings.IsRequiredCity"
+                               data-ng-model="$ctrl.registration.City"
+                               data-ng-change="$ctrl.processCity()"
+                               data-autocomplete-debounce="400"
+                               data-autocomplete-apply-on-blur="false" />
+                    </span>
+                    <div class="adv-form-field__error-slot">
+                        <div class="adv-form-field__error-text"
+                             data-ng-if="registrationForm.City.$error.required && (registrationForm.City.$touched || registrationForm.$submitted)">
+                            Поле обязательно для заполнения.
+                        </div>
+                        <div class="adv-form-field__error-text"
+                             data-ng-if="registrationForm.City.$valid && $ctrl.registration.City && !$ctrl.registration.Location">
+                            Выберите населенный пункт из списка.
+                        </div>
+                    </div>
+                </span>
+            </label>
+
             <label class="row middle-xs form-field-control"
                    data-ng-if="$ctrl.settings.IsShowBirthDay">
                 <span class="col-xs-12 form-field-name-wrap">
